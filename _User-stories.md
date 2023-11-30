@@ -1,0 +1,1 @@
+Section for storing user stories. User stories describe the problems and needs of the application users.
