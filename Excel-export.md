@@ -1,0 +1,1 @@
+As a user, I don`t want to lose my data when I delete the application. I want the backup to be available only for me. I want the backup to be made automatically.
