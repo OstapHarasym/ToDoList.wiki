@@ -1,1 +1,1 @@
-As I user I want to have a section that stores videos or podcasts. I want to see the total time of content I have there. I want to see the time of each item I have there. I want to be able to configure it to be shown for speeds 1x, 2x, 2.5x.
+As I user I want to have a section that stores videos or podcasts. I want to see the total time of content I have there. I want to see the time of each item I have there. I want to be able to configure it to be shown for speeds 1x, 2x, 2.5x. For each item, there should be a link, name, and preview image.
