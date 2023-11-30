@@ -2,4 +2,6 @@ A user story is an informal, general explanation of a software feature written f
 
 # User stories
 
-* [It's not a user story but a link to github](github.com)
+* [Excel export](https://github.com/OstapHarasym/ToDoList/wiki/Excel-export)
+* [Google calendar import](https://github.com/OstapHarasym/ToDoList/wiki/Google-calendar-import)
+* [To watch or listen](https://github.com/OstapHarasym/ToDoList/wiki/To-watch-or-listen)
