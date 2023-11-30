@@ -1,0 +1,1 @@
+As a user, I want to be able to import events and tasks from my Google calendar. I want this import to be made automatically.
